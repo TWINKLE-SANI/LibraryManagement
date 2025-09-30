@@ -27,7 +27,7 @@
   <link href="assets/css/main.css" rel="stylesheet">
 
 </head>
-<script src="https://widget.cxgenie.ai/widget.js" data-aid="3bc178d3-73bf-4e73-94d6-6902ddea7c44" data-lang="en"></script>
+
 <body class="index-page">
 
   <header id="header" class="header d-flex align-items-center fixed-top">

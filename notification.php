@@ -126,8 +126,20 @@ body {
 
 
 
+.cancel-button{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 16px;
+    min-width: 1px;
+}
 
 
+.cancel-button:hover{
+    background-color: dark red;
+}
 
 
 
@@ -264,7 +276,8 @@ h2 {
 
 .reservation-item{
     background-color:white;
-    min-width:450px;
+    min-width:400px;
+    max-width:400px;
     padding:30px;
     border-radius: 10px
 }

@@ -299,6 +299,21 @@ h2 {
 }
 
 
+.cancel-btn{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 16px;
+    min-width: 1px;
+    margin-top: 3px;
+}
+
+
+.cancel-btn:hover{
+    background-color: dark red;
+}
 
 
 
@@ -328,6 +343,7 @@ h2 {
     background-color:white;
     min-width:450px;
     padding:30px;
+    border-radius: 10px;
     
 }
 

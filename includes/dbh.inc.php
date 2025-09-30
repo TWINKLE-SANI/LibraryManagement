@@ -1,6 +1,6 @@
 <?php
 
-$dsn = "mysql:host=localhost;dbname=libary";
+$dsn = "mysql:host=localhost;dbname=librarydatabase";
 $dbusername = "root";
 $dbpassword = "";
 
